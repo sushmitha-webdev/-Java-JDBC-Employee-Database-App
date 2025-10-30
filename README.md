@@ -17,5 +17,5 @@ The project's purpose is to build a Java-based Employee Management System that u
 - MySQL Server
 - MySQL Connector/J JDBC driver
 
-##Exmaple Output
+## Example Output
 <img width="842" height="705" alt="Screenshot 2025-10-30 125636" src="https://github.com/user-attachments/assets/6b661a97-9f65-4af5-8f43-51c0742cafee" />
